@@ -1,0 +1,9 @@
+date,paid_by,category,amount,split_type,participants,weights
+2026-07-01,Ravi,Food,1200,equal,"['Ravi', 'Meena', 'Arun', 'Sara']",[]
+2026-07-01,Meena,Transport,800,weighted,"['Ravi', 'Meena', 'Arun', 'Sara']","[1.0, 2.0, 1.0, 1.0]"
+2026-07-02,Arun,Bills,2400,equal,"['Ravi', 'Meena', 'Arun', 'Sara']",[]
+2026-07-02,Sara,Refund,-400,equal,"['Ravi', 'Meena', 'Arun', 'Sara']",[]
+2026-07-03,Ravi,Food,1500,weighted,"['Ravi', 'Meena', 'Arun', 'Sara']","[3.0, 1.0, 1.0, 1.0]"
+2026-07-03,Meena,Snacks,500,equal,"['Ravi', 'Meena', 'Arun', 'Sara']",[]
+2026-07-04,Arun,Shopping,1800,equal,"['Ravi', 'Meena', 'Arun', 'Sara']",[]
+2026-07-04,Sara,Emergency,900,weighted,"['Ravi', 'Meena', 'Arun', 'Sara']","[1.0, 1.0, 2.0, 2.0]"
